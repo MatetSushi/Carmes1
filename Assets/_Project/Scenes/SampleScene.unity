@@ -161,7 +161,6 @@ GameObject:
   m_Component:
   - component: {fileID: 141298021}
   - component: {fileID: 141298020}
-  - component: {fileID: 141298022}
   - component: {fileID: 141298023}
   m_Layer: 0
   m_Name: Square
@@ -245,19 +244,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 103100023}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &141298022
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 141298019}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 371d6276c6f0a784e8d2f8d51cd3e0e5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  moveSpeed: 5
 --- !u!61 &141298023
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -748,7 +734,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 371d6276c6f0a784e8d2f8d51cd3e0e5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  moveSpeed: 5
+  walkSpeed: 3
+  runSpeed: 6
+  maxStamina: 100
+  staminaDrain: 25
+  staminaRegen: 15
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
