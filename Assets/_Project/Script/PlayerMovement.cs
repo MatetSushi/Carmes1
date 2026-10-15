@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -8,32 +9,53 @@ public class PlayerMovement : MonoBehaviour
 
     [Header("Sistema de Estamina")]
     [SerializeField] private float maxStamina = 100f;
-    [SerializeField] private float staminaDrain = 25f; // Estamina consumida por segundo al correr
+    [SerializeField] private float staminaDrain = 25f; // Estamina consumida por segundo
     [SerializeField] private float staminaRegen = 15f; // Estamina recuperada por segundo
+    [SerializeField] private float minStaminaToRun = 20f; // Estamina mínima para volver a correr tras agotarse
+
+    [Header("Interfaz de Usuario (UI)")]
+    [SerializeField] private Slider staminaBar;
 
     private float currentStamina;
     private Rigidbody2D rb;
     private Vector2 moveInput;
     private bool isRunning;
+    private bool isExhausted; // Controla si el personaje está exhausto
 
     private void Start()
     {
         rb = GetComponent<Rigidbody2D>();
         currentStamina = maxStamina;
+
+        if (staminaBar != null)
+        {
+            staminaBar.maxValue = maxStamina;
+            staminaBar.value = currentStamina;
+        }
     }
 
     private void Update()
     {
-        // 1. Entrada de movimiento
+        // 1. Lectura de controles
         float moveX = Input.GetAxisRaw("Horizontal");
         float moveY = Input.GetAxisRaw("Vertical");
         moveInput = new Vector2(moveX, moveY).normalized;
 
-        // 2. Lógica de carrera con Shift
         bool wantsToRun = Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
         bool isMoving = moveInput.magnitude > 0.1f;
 
-        if (wantsToRun && isMoving && currentStamina > 0)
+        // 2. Control del estado de agotamiento
+        if (currentStamina <= 0)
+        {
+            isExhausted = true; // Se agotó la estamina por completo
+        }
+        else if (isExhausted && currentStamina >= minStaminaToRun)
+        {
+            isExhausted = false; // Recuperó suficiente estamina para volver a correr
+        }
+
+        // 3. Lógica de carrera
+        if (wantsToRun && isMoving && !isExhausted && currentStamina > 0)
         {
             isRunning = true;
             currentStamina -= staminaDrain * Time.deltaTime;
@@ -48,11 +70,16 @@ public class PlayerMovement : MonoBehaviour
                 if (currentStamina > maxStamina) currentStamina = maxStamina;
             }
         }
+
+        // 4. Actualizar la barra de UI
+        if (staminaBar != null)
+        {
+            staminaBar.value = currentStamina;
+        }
     }
 
     private void FixedUpdate()
     {
-        // Aplicar velocidad dependiendo de si corre o camina
         float currentSpeed = isRunning ? runSpeed : walkSpeed;
         rb.MovePosition(rb.position + moveInput * currentSpeed * Time.fixedDeltaTime);
     }
