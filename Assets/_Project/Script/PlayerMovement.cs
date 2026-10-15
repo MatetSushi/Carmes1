@@ -1,24 +1,32 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 public class PlayerMovement : MonoBehaviour
 {
-    public float speed = 5f;
+    [Header("Configuración de Movimiento")]
+    [SerializeField] private float moveSpeed = 5f;
 
-    void Start()
+    private Rigidbody2D rb;
+    private Vector2 moveInput;
+
+    private void Start()
     {
-        Debug.Log("Hola Mundo, mi primer juego en Unity");
+        // Guarda la referencia al componente Rigidbody2D del personaje
+        rb = GetComponent<Rigidbody2D>();
     }
 
-    void Update()
+    private void Update()
     {
-        Vector2 input = Vector2.zero;
+        // Leer las entradas del teclado (WASD o Flechas)
+        float moveX = Input.GetAxisRaw("Horizontal");
+        float moveY = Input.GetAxisRaw("Vertical");
 
-        if (Keyboard.current.upArrowKey.isPressed || Keyboard.current.wKey.isPressed) input.y = 1;
-        if (Keyboard.current.downArrowKey.isPressed || Keyboard.current.sKey.isPressed) input.y = -1;
-        if (Keyboard.current.leftArrowKey.isPressed || Keyboard.current.aKey.isPressed) input.x = -1;
-        if (Keyboard.current.rightArrowKey.isPressed || Keyboard.current.dKey.isPressed) input.x = 1;
+        // Normalizar el vector evita que Miku se mueva más rápido en diagonal
+        moveInput = new Vector2(moveX, moveY).normalized;
+    }
 
-        transform.Translate(new Vector3(input.x, input.y, 0f) * speed * Time.deltaTime);
+    private void FixedUpdate()
+    {
+        // Mover el personaje mediante físicas a una velocidad constante
+        rb.MovePosition(rb.position + moveInput * moveSpeed * Time.fixedDeltaTime);
     }
 }
