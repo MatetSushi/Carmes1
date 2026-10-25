@@ -18,15 +18,20 @@ public class PlayerMovement : MonoBehaviour
 
     private float currentStamina;
     private Rigidbody2D rb;
+    private Animator animator;
     private Vector2 moveInput;
     private bool isRunning;
-    private bool isExhausted; // Controla si el personaje está exhausto
+    private bool isExhausted;
 
     private void Start()
     {
+        // Obtención de componentes
         rb = GetComponent<Rigidbody2D>();
+        animator = GetComponent<Animator>();
+
         currentStamina = maxStamina;
 
+        // Configuración inicial de la UI si existe
         if (staminaBar != null)
         {
             staminaBar.maxValue = maxStamina;
@@ -39,22 +44,41 @@ public class PlayerMovement : MonoBehaviour
         // 1. Lectura de controles
         float moveX = Input.GetAxisRaw("Horizontal");
         float moveY = Input.GetAxisRaw("Vertical");
-        moveInput = new Vector2(moveX, moveY).normalized;
+
+        Vector2 rawInput = new Vector2(moveX, moveY);
+        moveInput = rawInput.normalized;
 
         bool wantsToRun = Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
-        bool isMoving = moveInput.magnitude > 0.1f;
+        bool isMoving = rawInput.sqrMagnitude > 0.01f;
 
-        // 2. Control del estado de agotamiento
+        // 2. Control del Animator (Nombres exactos en minúsculas)
+        if (animator != null)
+        {
+            if (isMoving)
+            {
+                // Envía la dirección donde camina
+                animator.SetFloat("movex", moveX);
+                animator.SetFloat("movey", moveY);
+                animator.SetFloat("speed", 1f);
+            }
+            else
+            {
+                // Al detenerse, solo apaga la velocidad (mantiene movex y movey en su última posición)
+                animator.SetFloat("speed", 0f);
+            }
+        }
+
+        // 3. Control del estado de agotamiento (Estamina)
         if (currentStamina <= 0)
         {
-            isExhausted = true; // Se agotó la estamina por completo
+            isExhausted = true;
         }
         else if (isExhausted && currentStamina >= minStaminaToRun)
         {
-            isExhausted = false; // Recuperó suficiente estamina para volver a correr
+            isExhausted = false;
         }
 
-        // 3. Lógica de carrera
+        // 4. Lógica de carrera y consumo de estamina
         if (wantsToRun && isMoving && !isExhausted && currentStamina > 0)
         {
             isRunning = true;
@@ -71,7 +95,7 @@ public class PlayerMovement : MonoBehaviour
             }
         }
 
-        // 4. Actualizar la barra de UI
+        // 5. Actualizar la barra de UI si está asignada
         if (staminaBar != null)
         {
             staminaBar.value = currentStamina;
@@ -80,7 +104,11 @@ public class PlayerMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
+        // Movimiento físico mediante Rigidbody2D
         float currentSpeed = isRunning ? runSpeed : walkSpeed;
-        rb.MovePosition(rb.position + moveInput * currentSpeed * Time.fixedDeltaTime);
+        if (rb != null)
+        {
+            rb.MovePosition(rb.position + moveInput * currentSpeed * Time.fixedDeltaTime);
+        }
     }
 }
