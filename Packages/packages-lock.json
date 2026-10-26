@@ -97,7 +97,6 @@
       },
       "url": "https://packages.unity.com"
     },
-<<<<<<< Updated upstream
     "com.unity.ai.assistant": {
       "version": "2.20.0-pre.2",
       "depth": 0,
@@ -128,11 +127,6 @@
     "com.unity.burst": {
       "version": "2.0.0",
       "depth": 1,
-=======
-    "com.unity.burst": {
-      "version": "2.0.0",
-      "depth": 2,
->>>>>>> Stashed changes
       "source": "builtin",
       "dependencies": {}
     },
