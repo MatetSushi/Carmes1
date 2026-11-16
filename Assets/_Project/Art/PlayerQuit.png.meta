@@ -1,0 +1,994 @@
+fileFormatVersion: 2
+guid: 1b428ad5b9f05954689908cb61cf6dd6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6872254889243070270
+    second: PlayerQuit_0
+  - first:
+      213: -3222114606940049342
+    second: PlayerQuit_1
+  - first:
+      213: 7502062693605957413
+    second: PlayerQuit_2
+  - first:
+      213: -8152500341426408173
+    second: PlayerQuit_3
+  - first:
+      213: -8039420159325006008
+    second: PlayerQuit_4
+  - first:
+      213: 2608529741843308559
+    second: PlayerQuit_5
+  - first:
+      213: -426938191496077610
+    second: PlayerQuit_6
+  - first:
+      213: 2837081739244455689
+    second: PlayerQuit_7
+  - first:
+      213: 2466656054106538033
+    second: PlayerQuit_8
+  - first:
+      213: 2319776860319459571
+    second: PlayerQuit_9
+  - first:
+      213: -8609863840147884154
+    second: PlayerQuit_10
+  - first:
+      213: -3708509351342956871
+    second: PlayerQuit_11
+  - first:
+      213: 7075320004684215398
+    second: PlayerQuit_12
+  - first:
+      213: -8081176208024150017
+    second: PlayerQuit_13
+  - first:
+      213: 2765092576003392153
+    second: PlayerQuit_14
+  - first:
+      213: -3294936622168897350
+    second: PlayerQuit_15
+  - first:
+      213: 365816415740548512
+    second: PlayerQuit_16
+  - first:
+      213: 8964486862747818245
+    second: PlayerQuit_17
+  - first:
+      213: -5518973945033916769
+    second: PlayerQuit_18
+  - first:
+      213: -671563448403734453
+    second: PlayerQuit_19
+  - first:
+      213: -8313480051366214821
+    second: PlayerQuit_20
+  - first:
+      213: 5959969995377900704
+    second: PlayerQuit_21
+  - first:
+      213: -5448656830614167820
+    second: PlayerQuit_22
+  - first:
+      213: -945473609984462092
+    second: PlayerQuit_23
+  - first:
+      213: 35990882193005140
+    second: PlayerQuit_24
+  - first:
+      213: -7334403217822304658
+    second: PlayerQuit_25
+  - first:
+      213: -2213295912581753833
+    second: PlayerQuit_26
+  - first:
+      213: -2831976633207209591
+    second: PlayerQuit_27
+  - first:
+      213: -8501780966742138835
+    second: PlayerQuit_28
+  - first:
+      213: 5995822554135740511
+    second: PlayerQuit_29
+  - first:
+      213: -7649139037826945646
+    second: PlayerQuit_30
+  - first:
+      213: -7176155019175857084
+    second: PlayerQuit_31
+  - first:
+      213: 658101554159833526
+    second: PlayerQuit_32
+  - first:
+      213: -8960311738348867476
+    second: PlayerQuit_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PlayerQuit_0
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1139
+        width: 197
+        height: 365
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f464739672f5f50800000000000000
+      internalID: 6872254889243070270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_1
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1143
+        width: 200
+        height: 360
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240bdb326dfb843d0800000000000000
+      internalID: -3222114606940049342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_2
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 1136
+        width: 203
+        height: 368
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52fd71fa54eac1860800000000000000
+      internalID: 7502062693605957413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_3
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 1145
+        width: 199
+        height: 359
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315370e12208cde80800000000000000
+      internalID: -8152500341426408173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_4
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 1146
+        width: 198
+        height: 358
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8479153b5fd3e6090800000000000000
+      internalID: -8039420159325006008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_5
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1137
+        width: 202
+        height: 367
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f00ac98cafb533420800000000000000
+      internalID: 2608529741843308559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_6
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 1147
+        width: 200
+        height: 357
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de14d21af5331af0800000000000000
+      internalID: -426938191496077610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_7
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 1147
+        width: 204
+        height: 357
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907c9627fc65f5720800000000000000
+      internalID: 2837081739244455689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_8
+      rect:
+        serializedVersion: 2
+        x: 2239
+        y: 1142
+        width: 204
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1304610cc925b3220800000000000000
+      internalID: 2466656054106538033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_10
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 767
+        width: 174
+        height: 354
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6873183547e938880800000000000000
+      internalID: -8609863840147884154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_11
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 766
+        width: 175
+        height: 353
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be1dfab46ab88cc0800000000000000
+      internalID: -3708509351342956871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_12
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 762
+        width: 177
+        height: 358
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664fa6fbe06903260800000000000000
+      internalID: 7075320004684215398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_13
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 768
+        width: 175
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fffd1610e05e9df80800000000000000
+      internalID: -8081176208024150017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_14
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 767
+        width: 176
+        height: 353
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99280cb3c059f5620800000000000000
+      internalID: 2765092576003392153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_15
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 767
+        width: 174
+        height: 356
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8823679980642d0800000000000000
+      internalID: -3294936622168897350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_16
+      rect:
+        serializedVersion: 2
+        x: 1712
+        y: 767
+        width: 174
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5d8398714a31500800000000000000
+      internalID: 365816415740548512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_17
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 767
+        width: 178
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5095db74e41486c70800000000000000
+      internalID: 8964486862747818245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_18
+      rect:
+        serializedVersion: 2
+        x: 2255
+        y: 767
+        width: 175
+        height: 356
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9efd91107aa863b0800000000000000
+      internalID: -5518973945033916769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_19
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 376
+        width: 180
+        height: 355
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4052cd0a902ea6f0800000000000000
+      internalID: -671563448403734453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_20
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 376
+        width: 180
+        height: 355
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b534503a0f590ac80800000000000000
+      internalID: -8313480051366214821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_21
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 376
+        width: 179
+        height: 355
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac7c7e222116b250800000000000000
+      internalID: 5959969995377900704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_22
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 376
+        width: 177
+        height: 354
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fe9c341b7b7264b0800000000000000
+      internalID: -5448656830614167820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_23
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 376
+        width: 180
+        height: 355
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f2be54d2c001e2f0800000000000000
+      internalID: -945473609984462092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_24
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 376
+        width: 185
+        height: 355
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a5444448ddf7000800000000000000
+      internalID: 35990882193005140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_25
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 376
+        width: 181
+        height: 355
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66383af127f63a90800000000000000
+      internalID: -7334403217822304658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_26
+      rect:
+        serializedVersion: 2
+        x: 1986
+        y: 376
+        width: 182
+        height: 355
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7149db3181bc841e0800000000000000
+      internalID: -2213295912581753833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_27
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 0
+        width: 183
+        height: 328
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9814a7da14cc2b8d0800000000000000
+      internalID: -2831976633207209591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_28
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 0
+        width: 181
+        height: 339
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20682f414b930a80800000000000000
+      internalID: -8501780966742138835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_29
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 0
+        width: 180
+        height: 338
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f50498388d0753350800000000000000
+      internalID: 5995822554135740511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_30
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 0
+        width: 177
+        height: 338
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d60cc629cc8d590800000000000000
+      internalID: -7649139037826945646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_31
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 0
+        width: 179
+        height: 338
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 444f2ece70d296c90800000000000000
+      internalID: -7176155019175857084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_32
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 0
+        width: 177
+        height: 338
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b154d170eb022900800000000000000
+      internalID: 658101554159833526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerQuit_33
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 0
+        width: 183
+        height: 338
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c60f3fe92f396a380800000000000000
+      internalID: -8960311738348867476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6785b4c874452454c9b24ac178d569a5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PlayerQuit_0: 6872254889243070270
+      PlayerQuit_1: -3222114606940049342
+      PlayerQuit_10: -8609863840147884154
+      PlayerQuit_11: -3708509351342956871
+      PlayerQuit_12: 7075320004684215398
+      PlayerQuit_13: -8081176208024150017
+      PlayerQuit_14: 2765092576003392153
+      PlayerQuit_15: -3294936622168897350
+      PlayerQuit_16: 365816415740548512
+      PlayerQuit_17: 8964486862747818245
+      PlayerQuit_18: -5518973945033916769
+      PlayerQuit_19: -671563448403734453
+      PlayerQuit_2: 7502062693605957413
+      PlayerQuit_20: -8313480051366214821
+      PlayerQuit_21: 5959969995377900704
+      PlayerQuit_22: -5448656830614167820
+      PlayerQuit_23: -945473609984462092
+      PlayerQuit_24: 35990882193005140
+      PlayerQuit_25: -7334403217822304658
+      PlayerQuit_26: -2213295912581753833
+      PlayerQuit_27: -2831976633207209591
+      PlayerQuit_28: -8501780966742138835
+      PlayerQuit_29: 5995822554135740511
+      PlayerQuit_3: -8152500341426408173
+      PlayerQuit_30: -7649139037826945646
+      PlayerQuit_31: -7176155019175857084
+      PlayerQuit_32: 658101554159833526
+      PlayerQuit_33: -8960311738348867476
+      PlayerQuit_4: -8039420159325006008
+      PlayerQuit_5: 2608529741843308559
+      PlayerQuit_6: -426938191496077610
+      PlayerQuit_7: 2837081739244455689
+      PlayerQuit_8: 2466656054106538033
+      PlayerQuit_9: 2319776860319459571
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

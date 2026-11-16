@@ -54,19 +54,18 @@ public class PlayerMovement : MonoBehaviour
         // 2. Control del Animator (Nombres exactos en minúsculas)
         if (animator != null)
         {
-            if (isMoving)
-            {
-                // Envía la dirección donde camina
-                animator.SetFloat("movex", moveX);
-                animator.SetFloat("movey", moveY);
-                animator.SetFloat("speed", 1f);
-            }
-            else
-            {
-                // Al detenerse, solo apaga la velocidad (mantiene movex y movey en su última posición)
-                animator.SetFloat("speed", 0f);
-            }
+        if (isMoving)
+        {
+        // Actualizamos la dirección solo al movernos
+        animator.SetFloat("movex", moveX);
+        animator.SetFloat("movey", moveY);
+        animator.SetFloat("speed", 1f); // Activa la transición a Movement
         }
+        else
+        {
+        animator.SetFloat("speed", 0f); // Activa la transición de vuelta a Idle
+        }
+    }
 
         // 3. Control del estado de agotamiento (Estamina)
         if (currentStamina <= 0)
