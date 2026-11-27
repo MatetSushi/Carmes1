@@ -87,7 +87,6 @@ public class Event : MonoBehaviour
 
     void IniciarSalida()
     {
-        // 2. Encendemos el Animator recién cuando empiezan a caminar
         anim1.enabled = true;
         anim1.SetFloat("moveX", 1f);
         anim1.SetFloat("moveY", 0f);
@@ -100,5 +99,22 @@ public class Event : MonoBehaviour
 
         posicionInicialX = chica1.transform.position.x;
         saliendo = true;
+
+        StartCoroutine(PensamientoMiku());
+    }
+
+    IEnumerator PensamientoMiku()
+    {
+        panelDialogo.SetActive(true);
+
+        // Primera frase al irse las chicas
+        textoDialogo.text = "Miku: Qué curioso...";
+        yield return new WaitForSeconds(3f);
+
+        // Segunda frase justo después
+        textoDialogo.text = "Miku: Ya es hora de clases...";
+        yield return new WaitForSeconds(3f);
+
+        panelDialogo.SetActive(false);
     }
 }
