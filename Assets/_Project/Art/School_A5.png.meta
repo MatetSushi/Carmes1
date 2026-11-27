@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 2392240363868cd42a2c97427547f73e
+guid: 0bf4dd71e8d41594eb950dac1f38fd76
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6081253000217835118
-    second: Classroom_0
+      213: -8208414955083482899
+    second: School_A5_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 64
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Classroom_0
+      name: School_A5_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 491
-        width: 534
-        height: 491
+        x: 31
+        y: 479
+        width: 65
+        height: 33
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,20 +130,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e6633434263f46450800000000000000
-      internalID: 6081253000217835118
+      spriteID: de8be31a61ad51e80800000000000000
+      internalID: -8208414955083482899
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Classroom_1
+      name: School_A5_1
       rect:
         serializedVersion: 2
-        x: 534
-        y: 491
-        width: 534
-        height: 491
+        x: 96
+        y: 479
+        width: 64
+        height: 33
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -152,20 +152,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e9cef0aa58e85f1469e4108f7bb84d45
-      internalID: -1583756854
+      spriteID: 21de9bb007910e24d96b71dc145d56a5
+      internalID: -684842302
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Classroom_2
+      name: School_A5_2
       rect:
         serializedVersion: 2
-        x: 1068
-        y: 491
-        width: 534
-        height: 491
+        x: 32
+        y: 446
+        width: 64
+        height: 33
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -174,20 +174,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 797e9a6cb4afeb34b975a98be579893a
-      internalID: 297384417
+      spriteID: c718571f61debab4cbde9c4606462d34
+      internalID: -1999228618
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Classroom_3
+      name: School_A5_3
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 534
-        height: 491
+        x: 96
+        y: 446
+        width: 64
+        height: 33
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -196,52 +196,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: df59335f688809c49ba06e3f4a50d9ce
-      internalID: -1551813178
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Classroom_4
-      rect:
-        serializedVersion: 2
-        x: 534
-        y: 0
-        width: 534
-        height: 491
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 3ca7087c56c5bff4c86b9ad0ea3b780b
-      internalID: 1949138480
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Classroom_5
-      rect:
-        serializedVersion: 2
-        x: 1068
-        y: 0
-        width: 534
-        height: 491
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 68fd5292d7094b545aed27c409d24bae
-      internalID: -606587110
+      spriteID: 8e54dc4652c5057439dfcf7028cd4ca1
+      internalID: 1624302288
       vertices: []
       indices: 
       edges: []
@@ -250,7 +206,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 8832389d391607f41a745144d7d905e4
+    spriteID: fa6f7a2e1e1eb2a4685d8283a6805260
     internalID: 0
     vertices: []
     indices: 
@@ -260,14 +216,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":2.0},"gridSpriteSize":{"x":534.0,"y":491.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":96.0,"y":33.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Classroom_0: 6081253000217835118
-      Classroom_1: -1583756854
-      Classroom_2: 297384417
-      Classroom_3: -1551813178
-      Classroom_4: 1949138480
-      Classroom_5: -606587110
+      School_A5_0: -8208414955083482899
+      School_A5_1: -684842302
+      School_A5_2: -1999228618
+      School_A5_3: 1624302288
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
