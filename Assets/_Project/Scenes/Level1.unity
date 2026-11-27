@@ -18922,19 +18922,22 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MochilaDireccion
   spriteEspalda: {fileID: 4185341842523482930, guid: 59eeb9627f0e7c7419831dc2c31d088b, type: 3}
-  spriteFrenteCorreas: {fileID: 646580065716751343, guid: 59eeb9627f0e7c7419831dc2c31d088b, type: 3}
+  spriteFrenteCorreas: {fileID: -4707026474418287396, guid: 59eeb9627f0e7c7419831dc2c31d088b, type: 3}
   spriteDerecha: {fileID: 6417933524331995292, guid: 59eeb9627f0e7c7419831dc2c31d088b, type: 3}
   spriteIzquierda: {fileID: -4324592335964326799, guid: 59eeb9627f0e7c7419831dc2c31d088b, type: 3}
   spriteDiagonalDerecha: {fileID: 4327699956345180234, guid: 59eeb9627f0e7c7419831dc2c31d088b, type: 3}
   spriteDiagonalIzquierda: {fileID: -9008797524500606279, guid: 59eeb9627f0e7c7419831dc2c31d088b, type: 3}
+  ocultarDeFrente: 1
   posEspalda: {x: 0, y: -0.05}
-  posFrente: {x: 0, y: -0.03}
+  posFrente: {x: 0, y: -0.09}
   posDerecha: {x: -0.14, y: -0.05}
   posIzquierda: {x: 0.14, y: -0.05}
   posArribaDerecha: {x: -0.11, y: -0.05}
   posArribaIzquierda: {x: 0.11, y: -0.05}
   posAbajoDerecha: {x: -0.12, y: -0.04}
   posAbajoIzquierda: {x: 0.12, y: -0.04}
+  escalaNormal: {x: 0.65, y: 0.65}
+  escalaFrente: {x: 0.46, y: 0.55}
   frecuenciaPaso: 14
   alturaRebote: 0.015
 --- !u!1 &1303565052
