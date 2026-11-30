@@ -1,0 +1,289 @@
+fileFormatVersion: 2
+guid: c841836e143870d4eb95b558cd0571b3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4955559392232463569
+    second: Teketeke_back_0
+  - first:
+      213: 8248848507167883493
+    second: Teketeke_back_1
+  - first:
+      213: 5642324974437117136
+    second: Teketeke_back_2
+  - first:
+      213: -4773075904579995461
+    second: Teketeke_back_3
+  - first:
+      213: 5890101255455787759
+    second: Teketeke_back_4
+  - first:
+      213: 6712484547528149374
+    second: Teketeke_back_5
+  - first:
+      213: 5186324551879021853
+    second: Teketeke_back_6
+  - first:
+      213: 8680226185422293118
+    second: Teketeke_back_7
+  - first:
+      213: -3002687440210969577
+    second: Teketeke_back_8
+  - first:
+      213: -4806139021679182349
+    second: Teketeke_back_9
+  - first:
+      213: -708567853195457303
+    second: Teketeke_back_10
+  - first:
+      213: -6304794883165369805
+    second: Teketeke_back_11
+  - first:
+      213: 7003905617806905330
+    second: Teketeke_back_12
+  - first:
+      213: 8995494973826921164
+    second: Teketeke_back_13
+  - first:
+      213: 2389825988272296107
+    second: Teketeke_back_14
+  - first:
+      213: 5099639887399738078
+    second: Teketeke_back_15
+  - first:
+      213: -4144808674692800802
+    second: Teketeke_back_16
+  - first:
+      213: 7091472543909969730
+    second: Teketeke_back_17
+  - first:
+      213: -1962119926619123361
+    second: Teketeke_back_18
+  - first:
+      213: -1622039459686537760
+    second: Teketeke_back_19
+  - first:
+      213: -3511974840135679703
+    second: Teketeke_back_20
+  - first:
+      213: -3739909737002992350
+    second: Teketeke_back_21
+  - first:
+      213: -1089796248283594134
+    second: Teketeke_back_22
+  - first:
+      213: 6429843714983767497
+    second: Teketeke_back_23
+  - first:
+      213: -8923699729055440977
+    second: Teketeke_back_24
+  - first:
+      213: -3644852393551313032
+    second: Teketeke_back_25
+  - first:
+      213: -3883823195705207564
+    second: Teketeke_back_26
+  - first:
+      213: 777353591869701346
+    second: Teketeke_back_27
+  - first:
+      213: 8744502700479476867
+    second: Teketeke_back_28
+  - first:
+      213: 4367367169019005287
+    second: Teketeke_back_29
+  - first:
+      213: -6699286302584749872
+    second: Teketeke_back_30
+  - first:
+      213: -8052662875619855095
+    second: Teketeke_back_31
+  - first:
+      213: 2091728753158366009
+    second: Teketeke_back_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Teketeke_back_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 724
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2322aa0df05a3bb0800000000000000
+      internalID: -4955559392232463569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teketeke_back_1
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 724
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0c0c3530cc97270800000000000000
+      internalID: 8248848507167883493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teketeke_back_2
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 0
+        width: 724
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dca3a08ba09d4e40800000000000000
+      internalID: 5642324974437117136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e42089215a5a4f74badcc6a1fe3fc727
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":1.0},"gridSpriteSize":{"x":724.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Teketeke_back_0: -4955559392232463569
+      Teketeke_back_1: 8248848507167883493
+      Teketeke_back_2: 5642324974437117136
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
