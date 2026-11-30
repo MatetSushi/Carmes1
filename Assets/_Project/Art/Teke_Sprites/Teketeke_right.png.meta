@@ -58,7 +58,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -126,12 +126,12 @@ TextureImporter:
       name: Teketeke_right_0
       rect:
         serializedVersion: 2
-        x: 38
-        y: 23
-        width: 633
-        height: 651
+        x: 0
+        y: 0
+        width: 724
+        height: 724
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -148,12 +148,12 @@ TextureImporter:
       name: Teketeke_right_1
       rect:
         serializedVersion: 2
-        x: 756
+        x: 724
         y: 0
-        width: 522
-        height: 666
+        width: 724
+        height: 724
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -170,12 +170,12 @@ TextureImporter:
       name: Teketeke_right_2
       rect:
         serializedVersion: 2
-        x: 1496
-        y: 76
-        width: 593
-        height: 590
+        x: 1448
+        y: 0
+        width: 724
+        height: 724
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -188,121 +188,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: Teketeke_right_3
-      rect:
-        serializedVersion: 2
-        x: 2011
-        y: 594
-        width: 25
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d71153036592c6180800000000000000
-      internalID: -9120869695179386499
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Teketeke_right_4
-      rect:
-        serializedVersion: 2
-        x: 2061
-        y: 496
-        width: 60
-        height: 98
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ad43b2d27aea417a0800000000000000
-      internalID: -6407304336800795430
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Teketeke_right_5
-      rect:
-        serializedVersion: 2
-        x: 1353
-        y: 393
-        width: 34
-        height: 68
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 404a14c365b9cff80800000000000000
-      internalID: -8071405637474343932
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Teketeke_right_6
-      rect:
-        serializedVersion: 2
-        x: 1277
-        y: 300
-        width: 15
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 012e247539bd71150800000000000000
-      internalID: 5843380467407184400
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Teketeke_right_7
-      rect:
-        serializedVersion: 2
-        x: 796
-        y: 275
-        width: 12
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0605ccf4c2d7a79c0800000000000000
-      internalID: -3928690095656513440
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 85b5fc1b341b3d349b4af5d310a53a81
     internalID: 0
     vertices: []
     indices: 
@@ -310,16 +200,13 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":1.0},"gridSpriteSize":{"x":724.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Teketeke_right_0: -8197598274152267634
       Teketeke_right_1: -1665723149059861744
       Teketeke_right_2: -9139480365498783519
-      Teketeke_right_3: -9120869695179386499
-      Teketeke_right_4: -6407304336800795430
-      Teketeke_right_5: -8071405637474343932
-      Teketeke_right_6: 5843380467407184400
-      Teketeke_right_7: -3928690095656513440
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
