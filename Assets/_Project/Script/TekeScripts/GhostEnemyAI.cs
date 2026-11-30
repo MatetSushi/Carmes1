@@ -1,7 +1,7 @@
-
 using UnityEngine;
 
-[RequireComponent(typeof(Rigidbody2D))]
+[RequireComponent(typeof(TekeWaypoints))]
+[RequireComponent(typeof(TekeNavigation))]
 public class GhostEnemyAI : MonoBehaviour
 {
     private enum Estado
@@ -9,24 +9,22 @@ public class GhostEnemyAI : MonoBehaviour
         Patrullando,
         Persiguiendo,
         Retirandose,
-        Descansando
+        Descansando,
+        RetomandoPatrulla
     }
 
     [Header("Referencias")]
     [SerializeField] private Transform miku;
     [SerializeField] private Animator animator;
 
-    [Header("Sistema de Patrullaje")]
-    [SerializeField] private Transform puntosPatrullaje;
+    [Header("Velocidades")]
     [SerializeField] private float velocidadPatrulla = 1.5f;
+    [SerializeField] private float velocidadPersecucion = 4f;
+    [SerializeField] private float velocidadRetirada = 2f;
 
     [Header("Deteccion")]
     [SerializeField] private float rangoDeteccion = 6f;
     [SerializeField] private float rangoPerdida = 10f;
-
-    [Header("Velocidades")]
-    [SerializeField] private float velocidadPersecucion = 4f;
-    [SerializeField] private float velocidadRetirada = 2f;
 
     [Header("Ataque")]
     [SerializeField] private float rangoAtaque = 0.9f;
@@ -37,42 +35,76 @@ public class GhostEnemyAI : MonoBehaviour
     [SerializeField] private float duracionRetirada = 1.2f;
     [SerializeField] private float tiempoDescanso = 3f;
 
+    [Header("Obstaculos")]
+    [SerializeField] private LayerMask capasObstaculos;
+    [SerializeField] private float margenPared = 0.03f;
+
+    [Header("Navegacion")]
+    [SerializeField] private float intervaloRuta = 1f;
+    [SerializeField] private float cambioDestino = 0.75f;
+
     [Header("Estado Actual")]
     [SerializeField] private Estado estadoActual;
 
-    private Rigidbody2D rb;
+    private TekeWaypoints waypoints;
+    private TekeNavigation navegacion;
     private PlayerHealth saludMiku;
 
-    private Vector2 posicionInicial;
     private Vector2 destinoRetirada;
 
-    private int puntoActual;
     private float temporizador;
     private float siguienteBusqueda;
 
     private void Awake()
     {
-        rb = GetComponent<Rigidbody2D>();
+        waypoints = GetComponent<TekeWaypoints>();
+        navegacion = GetComponent<TekeNavigation>();
 
         if (animator == null)
             animator = GetComponentInChildren<Animator>();
+
+        if (waypoints == null || navegacion == null)
+        {
+            Debug.LogError(
+                "Faltan componentes de Teke.",
+                this
+            );
+
+            enabled = false;
+            return;
+        }
+
+        bool configurado = navegacion.Configurar(
+            animator,
+            capasObstaculos,
+            margenPared,
+            intervaloRuta,
+            cambioDestino
+        );
+
+        if (!configurado)
+        {
+            enabled = false;
+            return;
+        }
+
+        if (capasObstaculos.value == 0)
+        {
+            Debug.LogWarning(
+                "Teke no tiene capas de obstaculos asignadas.",
+                this
+            );
+        }
     }
 
     private void Start()
     {
-        posicionInicial = rb.position;
-
         estadoActual = Estado.Patrullando;
-
-        // Encontrar automáticamente los puntos.
-        if (puntosPatrullaje == null && transform.parent != null)
-        {
-            puntosPatrullaje =
-                transform.parent.Find("PuntosPatrullaje");
-        }
 
         BuscarMiku();
     }
+
+    // BUSQUEDA AUTOMATICA DE MIKU
 
     private void BuscarMiku()
     {
@@ -87,60 +119,98 @@ public class GhostEnemyAI : MonoBehaviour
                 miku = jugador.transform;
         }
 
-        if (miku != null)
+        if (miku == null)
+            return;
+
+        saludMiku =
+            miku.GetComponentInParent<PlayerHealth>();
+
+        if (saludMiku == null)
         {
             saludMiku =
-                miku.GetComponentInParent<PlayerHealth>();
+                miku.GetComponentInChildren<PlayerHealth>();
+        }
 
-            if (saludMiku == null)
-                saludMiku =
-                    miku.GetComponentInChildren<PlayerHealth>();
-
-            if (saludMiku == null)
-                Debug.LogWarning("Miku no tiene PlayerHealth.");
+        if (saludMiku == null)
+        {
+            Debug.LogWarning(
+                "Miku no tiene PlayerHealth.",
+                this
+            );
         }
     }
 
+    // CONTROL PRINCIPAL DE LA IA
+
     private void FixedUpdate()
     {
-        // Buscar a Miku si todavía no está disponible.
-        if (miku == null && Time.time >= siguienteBusqueda)
+        if (miku == null &&
+            Time.time >= siguienteBusqueda)
+        {
             BuscarMiku();
+        }
 
-        // Patrullar aunque no exista un jugador.
+        // Patrullar si no existe un jugador.
         if (miku == null)
         {
-            estadoActual = Estado.Patrullando;
-            Patrullar();
+            CambiarEstado(Estado.Patrullando);
+
+            Patrullar(false);
+
             return;
         }
 
-        // Detenerse si Miku ha sido derrotada.
-        if (saludMiku != null && saludMiku.EstaDerrotada)
+        // Detenerse si Miku fue derrotada.
+        if (saludMiku != null &&
+            saludMiku.EstaDerrotada)
         {
-            DetenerAnimacion();
+            navegacion.Detener();
             return;
         }
 
-        float distancia =
-            Vector2.Distance(rb.position, miku.position);
+        float distancia = Vector2.Distance(
+            navegacion.Posicion,
+            miku.position
+        );
+
+        bool visible =
+            distancia <= Mathf.Max(
+                rangoDeteccion,
+                rangoPerdida
+            ) &&
+            navegacion.TieneLineaDeVision(
+                miku.position
+            );
+
+        bool detectada =
+            visible &&
+            distancia <= rangoDeteccion;
 
         switch (estadoActual)
         {
             case Estado.Patrullando:
 
-                if (distancia <= rangoDeteccion)
-                    estadoActual = Estado.Persiguiendo;
+                if (detectada)
+                {
+                    CambiarEstado(
+                        Estado.Persiguiendo
+                    );
+                }
                 else
-                    Patrullar();
+                {
+                    Patrullar(false);
+                }
 
                 break;
 
             case Estado.Persiguiendo:
 
-                if (distancia > rangoPerdida)
+                if (!visible ||
+                    distancia > rangoPerdida)
                 {
-                    estadoActual = Estado.Patrullando;
+                    CambiarEstado(
+                        Estado.RetomandoPatrulla
+                    );
                 }
                 else if (distancia <= rangoAtaque)
                 {
@@ -148,7 +218,7 @@ public class GhostEnemyAI : MonoBehaviour
                 }
                 else
                 {
-                    MoverHacia(
+                    navegacion.MoverConRuta(
                         miku.position,
                         velocidadPersecucion
                     );
@@ -160,191 +230,171 @@ public class GhostEnemyAI : MonoBehaviour
 
                 temporizador -= Time.fixedDeltaTime;
 
-                MoverHacia(
-                    destinoRetirada,
-                    velocidadRetirada
-                );
-
                 if (temporizador <= 0f ||
                     Vector2.Distance(
-                        rb.position, destinoRetirada
-                    ) <= 0.1f)
+                        navegacion.Posicion,
+                        destinoRetirada
+                    ) <= 0.1f ||
+                    !navegacion.MoverDirecto(
+                        destinoRetirada,
+                        velocidadRetirada
+                    ))
                 {
-                    estadoActual = Estado.Descansando;
-                    temporizador = tiempoDescanso;
-
-                    DetenerAnimacion();
+                    IniciarDescanso();
                 }
 
                 break;
 
             case Estado.Descansando:
 
-                DetenerAnimacion();
+                navegacion.Detener();
 
                 temporizador -= Time.fixedDeltaTime;
 
                 if (temporizador <= 0f)
                 {
-                    if (distancia <= rangoDeteccion)
-                        estadoActual = Estado.Persiguiendo;
-                    else
-                        estadoActual = Estado.Patrullando;
+                    CambiarEstado(
+                        detectada
+                        ? Estado.Persiguiendo
+                        : Estado.RetomandoPatrulla
+                    );
+                }
+
+                break;
+
+            case Estado.RetomandoPatrulla:
+
+                if (detectada)
+                {
+                    CambiarEstado(
+                        Estado.Persiguiendo
+                    );
+                }
+                else
+                {
+                    Patrullar(true);
                 }
 
                 break;
         }
     }
 
-    private void Patrullar()
+    // SOLICITAR EL DESTINO DE PATRULLAJE
+
+    private void Patrullar(bool retomando)
     {
-        // Si no existen puntos, regresar al inicio.
-        if (puntosPatrullaje == null ||
-            puntosPatrullaje.childCount == 0)
+        Vector2 destino =
+            waypoints.ObtenerDestino();
+
+        if (waypoints.LlegoAlDestino(
+            navegacion.Posicion
+        ) && navegacion.CaminoLibre(destino))
         {
-            MoverHacia(posicionInicial, velocidadPatrulla);
-            return;
+            if (retomando)
+            {
+                CambiarEstado(
+                    Estado.Patrullando
+                );
+            }
+
+            waypoints.AvanzarPunto();
+
+            Vector2 nuevoDestino =
+                waypoints.ObtenerDestino();
+
+            if (Vector2.Distance(
+                destino, nuevoDestino
+            ) > 0.001f)
+            {
+                navegacion.ReiniciarRuta();
+            }
+
+            destino = nuevoDestino;
         }
 
-        int cantidadPuntos = puntosPatrullaje.childCount;
-
-        puntoActual %= cantidadPuntos;
-
-        Transform destino =
-            puntosPatrullaje.GetChild(puntoActual);
-
-        MoverHacia(destino.position, velocidadPatrulla);
-
-        // Pasar al siguiente punto cuando llegue.
-        if (Vector2.Distance(
-            rb.position, destino.position
-        ) <= 0.1f)
-        {
-            puntoActual++;
-
-            // Volver al primer punto.
-            if (puntoActual >= cantidadPuntos)
-                puntoActual = 0;
-        }
+        navegacion.MoverConRuta(
+            destino,
+            velocidadPatrulla
+        );
     }
+
+    // SISTEMA DE ATAQUE Y DAÑO
 
     private void Atacar()
     {
-        DetenerAnimacion();
-
         if (saludMiku != null)
+        {
             saludMiku.RecibirDanio(danio);
+        }
 
-        Vector2 direccionRetirada =
-            (rb.position - (Vector2)miku.position).normalized;
+        Vector2 direccion =
+            navegacion.Posicion -
+            (Vector2)miku.position;
 
-        if (direccionRetirada.sqrMagnitude < 0.001f)
-            direccionRetirada = Vector2.up;
+        direccion = direccion.normalized;
+
+        if (direccion.sqrMagnitude < 0.001f)
+            direccion = Vector2.up;
 
         destinoRetirada =
-            rb.position +
-            direccionRetirada * distanciaRetirada;
+            navegacion.Posicion +
+            direccion * distanciaRetirada;
 
         temporizador = duracionRetirada;
 
-        estadoActual = Estado.Retirandose;
-    }
-
-    private void MoverHacia(Vector2 destino, float velocidad)
-    {
-        Vector2 nuevaPosicion = Vector2.MoveTowards(
-            rb.position,
-            destino,
-            velocidad * Time.fixedDeltaTime
+        CambiarEstado(
+            Estado.Retirandose
         );
-
-        Vector2 direccion = nuevaPosicion - rb.position;
-
-        rb.MovePosition(nuevaPosicion);
-
-        ActualizarAnimacion(direccion);
     }
 
-    private void ActualizarAnimacion(Vector2 direccion)
+    private void IniciarDescanso()
     {
-        if (animator == null)
+        temporizador = tiempoDescanso;
+
+        CambiarEstado(
+            Estado.Descansando
+        );
+    }
+
+    // ADMINISTRACION DE ESTADOS
+
+    private void CambiarEstado(Estado nuevo)
+    {
+        if (estadoActual == nuevo)
             return;
 
-        if (direccion.sqrMagnitude < 0.000001f)
-        {
-            DetenerAnimacion();
-            return;
-        }
+        estadoActual = nuevo;
 
-        animator.speed = 1f;
-
-        if (Mathf.Abs(direccion.x) > Mathf.Abs(direccion.y))
-        {
-            animator.SetInteger(
-                "Direccion",
-                direccion.x > 0f ? 3 : 2
-            );
-        }
-        else
-        {
-            animator.SetInteger(
-                "Direccion",
-                direccion.y > 0f ? 1 : 0
-            );
-        }
+        navegacion.ReiniciarRuta();
+        navegacion.Detener();
     }
 
-    private void DetenerAnimacion()
-    {
-        if (animator != null)
-            animator.speed = 0f;
-    }
+    // VISUALIZACION DE LOS RANGOS
 
     private void OnDrawGizmosSelected()
     {
-        // Rango de detección.
+        // Deteccion.
         Gizmos.color = Color.yellow;
+
         Gizmos.DrawWireSphere(
-            transform.position, rangoDeteccion
+            transform.position,
+            rangoDeteccion
         );
 
-        // Rango de ataque.
+        // Ataque.
         Gizmos.color = Color.red;
+
         Gizmos.DrawWireSphere(
-            transform.position, rangoAtaque
+            transform.position,
+            rangoAtaque
         );
 
-        // Rango de pérdida.
+        // Perdida del jugador.
         Gizmos.color = Color.cyan;
+
         Gizmos.DrawWireSphere(
-            transform.position, rangoPerdida
+            transform.position,
+            rangoPerdida
         );
-
-        Transform ruta = puntosPatrullaje;
-
-        if (ruta == null && transform.parent != null)
-            ruta = transform.parent.Find("PuntosPatrullaje");
-
-        if (ruta == null || ruta.childCount == 0)
-            return;
-
-        // Dibujar la ruta de patrullaje.
-        Gizmos.color = Color.green;
-
-        for (int i = 0; i < ruta.childCount; i++)
-        {
-            Transform punto = ruta.GetChild(i);
-
-            Transform siguiente = ruta.GetChild(
-                (i + 1) % ruta.childCount
-            );
-
-            Gizmos.DrawSphere(punto.position, 0.12f);
-
-            Gizmos.DrawLine(
-                punto.position,
-                siguiente.position
-            );
-        }
     }
 }
