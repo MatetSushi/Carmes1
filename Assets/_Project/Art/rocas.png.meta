@@ -1,0 +1,1406 @@
+fileFormatVersion: 2
+guid: be51ede51b2fddc4d9e5900b9ac3ccb1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2507816583152990964
+    second: rocas_0
+  - first:
+      213: 7671325810134624728
+    second: rocas_1
+  - first:
+      213: -8101342611854001371
+    second: rocas_2
+  - first:
+      213: 4791371219046465690
+    second: rocas_3
+  - first:
+      213: 3804204176486321388
+    second: rocas_4
+  - first:
+      213: -5045611036818908210
+    second: rocas_5
+  - first:
+      213: -470711270622002328
+    second: rocas_6
+  - first:
+      213: 9050801168262598620
+    second: rocas_7
+  - first:
+      213: -664651579694239964
+    second: rocas_8
+  - first:
+      213: 8792786579345305660
+    second: rocas_9
+  - first:
+      213: -6316319895772671239
+    second: rocas_10
+  - first:
+      213: -9220014266690189294
+    second: rocas_11
+  - first:
+      213: 5073443751351385812
+    second: rocas_12
+  - first:
+      213: 5241187497369190825
+    second: rocas_13
+  - first:
+      213: 8736238344904289796
+    second: rocas_14
+  - first:
+      213: 5560264303441479474
+    second: rocas_15
+  - first:
+      213: 6788149272098645669
+    second: rocas_16
+  - first:
+      213: 9219264563162332607
+    second: rocas_17
+  - first:
+      213: -3354150151019151367
+    second: rocas_18
+  - first:
+      213: -6555956667508745238
+    second: rocas_19
+  - first:
+      213: -1181858112410762869
+    second: rocas_20
+  - first:
+      213: -9050530143192020218
+    second: rocas_21
+  - first:
+      213: 1102093244088216576
+    second: rocas_22
+  - first:
+      213: 3932403620218225771
+    second: rocas_23
+  - first:
+      213: -4556675297065520882
+    second: rocas_24
+  - first:
+      213: -5714807693286231138
+    second: rocas_25
+  - first:
+      213: 1776227266641368128
+    second: rocas_26
+  - first:
+      213: -8441682024856586083
+    second: rocas_27
+  - first:
+      213: -4667301659984703706
+    second: rocas_28
+  - first:
+      213: -1879349590991674982
+    second: rocas_29
+  - first:
+      213: 1404250858255898524
+    second: rocas_30
+  - first:
+      213: 4911702774586726213
+    second: rocas_31
+  - first:
+      213: 2834045648039133108
+    second: rocas_32
+  - first:
+      213: -6012888108124889099
+    second: rocas_33
+  - first:
+      213: 2094111058455814578
+    second: rocas_34
+  - first:
+      213: 8936118867488438117
+    second: rocas_35
+  - first:
+      213: -1688178398154887416
+    second: rocas_36
+  - first:
+      213: 7850297617339560006
+    second: rocas_37
+  - first:
+      213: -2712021871658665548
+    second: rocas_38
+  - first:
+      213: 2536614897971339895
+    second: rocas_39
+  - first:
+      213: 5218336905328983782
+    second: rocas_40
+  - first:
+      213: -2629669124192244663
+    second: rocas_41
+  - first:
+      213: 6766398691044388589
+    second: rocas_42
+  - first:
+      213: 1254792705692711626
+    second: rocas_43
+  - first:
+      213: -7644049267256233671
+    second: rocas_44
+  - first:
+      213: -4596413774254998952
+    second: rocas_45
+  - first:
+      213: 6285046083147769353
+    second: rocas_46
+  - first:
+      213: -7342721805372520020
+    second: rocas_47
+  - first:
+      213: -3732038981786154230
+    second: rocas_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rocas_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 843
+        width: 94
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c050557ca12723dd0800000000000000
+      internalID: -2507816583152990964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_1
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 847
+        width: 90
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d92c5d0e26067a60800000000000000
+      internalID: 7671325810134624728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_2
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 843
+        width: 94
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52bf4b831df329f80800000000000000
+      internalID: -8101342611854001371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_3
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 847
+        width: 90
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a908b4aecbe5e7240800000000000000
+      internalID: 4791371219046465690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_4
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 859
+        width: 74
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec46800b8f3bc430800000000000000
+      internalID: 3804204176486321388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_5
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 859
+        width: 74
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb5e9bae736af9b0800000000000000
+      internalID: -5045611036818908210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_6
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 859
+        width: 82
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8638dc2e792b779f0800000000000000
+      internalID: -470711270622002328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_7
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 863
+        width: 78
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf8bf695b7ea9d70800000000000000
+      internalID: 9050801168262598620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_8
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 759
+        width: 158
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f2ce4e8eea6c6f0800000000000000
+      internalID: -664651579694239964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_9
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 787
+        width: 158
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30f2b7cec0460a70800000000000000
+      internalID: 8792786579345305660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_10
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 719
+        width: 94
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2dcb4258ce758a0800000000000000
+      internalID: -6316319895772671239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_11
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 719
+        width: 90
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218c5e9cfddeb0080800000000000000
+      internalID: -9220014266690189294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_12
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 719
+        width: 94
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de793b263e786640800000000000000
+      internalID: 5073443751351385812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_13
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 719
+        width: 90
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a1c8e582407cb840800000000000000
+      internalID: 5241187497369190825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_14
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 735
+        width: 78
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40eaa25fc7a5d3970800000000000000
+      internalID: 8736238344904289796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_15
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 731
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2370ae7ace60a2d40800000000000000
+      internalID: 5560264303441479474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_16
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 735
+        width: 78
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a624cd3cc9543e50800000000000000
+      internalID: 6788149272098645669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_17
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 735
+        width: 78
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd33a1464861ff70800000000000000
+      internalID: 9219264563162332607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_18
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 587
+        width: 94
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff3e2d653aa371d0800000000000000
+      internalID: -3354150151019151367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_19
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 587
+        width: 90
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb994655209405a0800000000000000
+      internalID: -6555956667508745238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_20
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 587
+        width: 94
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b81c7dafe42399fe0800000000000000
+      internalID: -1181858112410762869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_21
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 587
+        width: 90
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b031a59ce066280800000000000000
+      internalID: -9050530143192020218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_22
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 595
+        width: 118
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c6c3367fb6b4f00800000000000000
+      internalID: 1102093244088216576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_23
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 607
+        width: 90
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6441900244b29630800000000000000
+      internalID: 3932403620218225771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_24
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 579
+        width: 130
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e01bc99a5ff63c0c0800000000000000
+      internalID: -4556675297065520882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_25
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 607
+        width: 78
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93310a6eace0b0b0800000000000000
+      internalID: -5714807693286231138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_26
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 519
+        width: 162
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0449584c94d66a810800000000000000
+      internalID: 1776227266641368128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_27
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 527
+        width: 189
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d987f91acee19da80800000000000000
+      internalID: -8441682024856586083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_28
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 463
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f45016ed96a3fb0800000000000000
+      internalID: -4667301659984703706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_29
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 463
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a916a2411853be5e0800000000000000
+      internalID: -1879349590991674982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_30
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 463
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9751ed27b6ec7310800000000000000
+      internalID: 1404250858255898524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_31
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 463
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547da8176afd92440800000000000000
+      internalID: 4911702774586726213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_32
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 455
+        width: 114
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf3d90608d845720800000000000000
+      internalID: 2834045648039133108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_33
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 459
+        width: 102
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff9b019f1eed8ca0800000000000000
+      internalID: -6012888108124889099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_34
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 455
+        width: 118
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b1e97f99e6cf0d10800000000000000
+      internalID: 2094111058455814578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_35
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 475
+        width: 74
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 567705fa3c8730c70800000000000000
+      internalID: 8936118867488438117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 485
+        height: 453
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f6d74f0b26298e0800000000000000
+      internalID: -1688178398154887416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_37
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 447
+        width: 26
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640be9e171cd1fc60800000000000000
+      internalID: 7850297617339560006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_38
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 335
+        width: 86
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9f1b40a76fc5ad0800000000000000
+      internalID: -2712021871658665548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_39
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 327
+        width: 102
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772ab856fcdd33320800000000000000
+      internalID: 2536614897971339895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_40
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 335
+        width: 102
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eef17874c14b6840800000000000000
+      internalID: 5218336905328983782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_41
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 207
+        width: 98
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c65b73dd9818bd0800000000000000
+      internalID: -2629669124192244663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_42
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 203
+        width: 90
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee6e5472c317ed50800000000000000
+      internalID: 6766398691044388589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_43
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 203
+        width: 94
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acab091515be96110800000000000000
+      internalID: 1254792705692711626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_44
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 139
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9317b9bf0b1eae590800000000000000
+      internalID: -7644049267256233671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_45
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 79
+        width: 98
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a71d076024630c0800000000000000
+      internalID: -4596413774254998952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_46
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 79
+        width: 114
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906abfeec18f83750800000000000000
+      internalID: 6285046083147769353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_47
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 83
+        width: 102
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca98142eb69691a90800000000000000
+      internalID: -7342721805372520020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocas_48
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 119
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0bc9bab152253cc0800000000000000
+      internalID: -3732038981786154230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rocas_0: -2507816583152990964
+      rocas_1: 7671325810134624728
+      rocas_10: -6316319895772671239
+      rocas_11: -9220014266690189294
+      rocas_12: 5073443751351385812
+      rocas_13: 5241187497369190825
+      rocas_14: 8736238344904289796
+      rocas_15: 5560264303441479474
+      rocas_16: 6788149272098645669
+      rocas_17: 9219264563162332607
+      rocas_18: -3354150151019151367
+      rocas_19: -6555956667508745238
+      rocas_2: -8101342611854001371
+      rocas_20: -1181858112410762869
+      rocas_21: -9050530143192020218
+      rocas_22: 1102093244088216576
+      rocas_23: 3932403620218225771
+      rocas_24: -4556675297065520882
+      rocas_25: -5714807693286231138
+      rocas_26: 1776227266641368128
+      rocas_27: -8441682024856586083
+      rocas_28: -4667301659984703706
+      rocas_29: -1879349590991674982
+      rocas_3: 4791371219046465690
+      rocas_30: 1404250858255898524
+      rocas_31: 4911702774586726213
+      rocas_32: 2834045648039133108
+      rocas_33: -6012888108124889099
+      rocas_34: 2094111058455814578
+      rocas_35: 8936118867488438117
+      rocas_36: -1688178398154887416
+      rocas_37: 7850297617339560006
+      rocas_38: -2712021871658665548
+      rocas_39: 2536614897971339895
+      rocas_4: 3804204176486321388
+      rocas_40: 5218336905328983782
+      rocas_41: -2629669124192244663
+      rocas_42: 6766398691044388589
+      rocas_43: 1254792705692711626
+      rocas_44: -7644049267256233671
+      rocas_45: -4596413774254998952
+      rocas_46: 6285046083147769353
+      rocas_47: -7342721805372520020
+      rocas_48: -3732038981786154230
+      rocas_5: -5045611036818908210
+      rocas_6: -470711270622002328
+      rocas_7: 9050801168262598620
+      rocas_8: -664651579694239964
+      rocas_9: 8792786579345305660
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
