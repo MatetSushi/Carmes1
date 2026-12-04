@@ -10,7 +10,7 @@ public class BackpackPickup : MonoBehaviour
     [Header("Indicador Visual (Globo / Presiona E)")]
     public GameObject indicadorInteraccion;
     public TextMeshProUGUI textoIndicador;
-    public string mensajeInteraccion = "E (Interactuar)";
+    public string mensajeInteraccion = "E (Recoger)";
 
     [Header("Visual en el jugador")]
     [Tooltip("Arrastra aquí el objeto MochilaVisual que está dentro de Miku")]

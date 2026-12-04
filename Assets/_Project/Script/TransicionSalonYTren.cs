@@ -19,18 +19,19 @@ public class TransicionSalonYTren : MonoBehaviour
 
     [Header("Transición al Nivel 2 (Tren Fallando)")]
     public string nombreEscenaNivel2 = "Level2";
-    public Transform puntoVagonTren; // Punto dentro del tren donde Miku sube antes de fallar (opcional)
-    public float duracionViajeNormal = 1.5f;
+    public Transform puntoVagonTren;
+    public float duracionViajeNormal = 2.0f;
     public float duracionFalloTren = 3.0f;
     public float intensidadSacudida = 0.12f;
 
-    [Header("Audio de Diálogo y Fallo de Tren")]
+    [Header("Audio de Diálogo, Campana y Fallo de Tren")]
     public AudioSource audioSourceTexto;
     public AudioClip sonidoTecleo;
     [Space(5)]
     public AudioSource audioSourceTren;
+    public AudioClip sonidoCampana;
     public AudioClip sonidoTrenNormal;
-    public AudioClip sonidoFalloChispas; // Chirrido de frenos / chispas / apagón
+    public AudioClip sonidoFalloChispas;
 
     [Header("Jugador")]
     public MonoBehaviour scriptMovimientoMiku;
@@ -42,9 +43,11 @@ public class TransicionSalonYTren : MonoBehaviour
     {
         if (pantallaNegra != null)
         {
-            pantallaNegra.gameObject.SetActive(true);
             pantallaNegra.raycastTarget = false;
-            pantallaNegra.color = new Color(0f, 0f, 0f, 0f);
+            Color c = pantallaNegra.color;
+            c.a = 0f;
+            pantallaNegra.color = c;
+            pantallaNegra.gameObject.SetActive(false);
         }
 
         if (triggerPuntoTren != null) triggerPuntoTren.enabled = false;
@@ -52,6 +55,8 @@ public class TransicionSalonYTren : MonoBehaviour
 
     public void ActivarZona(string nombreZona, GameObject jugador)
     {
+        Debug.Log("Zona activada: " + nombreZona);
+
         if (nombreZona == "Salon" && !pasoPorSalon)
         {
             pasoPorSalon = true;
@@ -71,10 +76,16 @@ public class TransicionSalonYTren : MonoBehaviour
         Rigidbody2D rb = jugador.GetComponent<Rigidbody2D>();
         if (rb != null) rb.linearVelocity = Vector2.zero;
 
-        // 1. La pantalla se pone negra rápido (0.25 segundos)
-        yield return StartCoroutine(Fundido(0f, 1f, 0.25f));
+        // 1. Pantalla negra de transición (igual que en Teletransportador)
+        yield return StartCoroutine(Fundido(0f, 1f, 0.6f));
 
-        // 2. Mientras está en negro, volteamos a Miku para que mire de frente
+        // Suena la campana mientras está en negro y volteamos a Miku de frente
+        if (audioSourceTren != null && sonidoCampana != null)
+        {
+            audioSourceTren.spatialBlend = 0f;
+            audioSourceTren.PlayOneShot(sonidoCampana);
+        }
+
         Animator animMiku = jugador.GetComponent<Animator>();
         if (animMiku != null)
         {
@@ -83,14 +94,14 @@ public class TransicionSalonYTren : MonoBehaviour
             animMiku.SetFloat("speed", 0f);
         }
 
-        // 3. Dice "Ya es hora de irse, es tarde..." con la pantalla en negro
-        yield return StartCoroutine(MostrarDialogoConAudio("Miku", "Ya es hora de irse, es tarde...", 3f));
+        // Pausa en negro
+        yield return new WaitForSeconds(2.0f);
 
-        // 4. La pantalla vuelve a aclararse rápido (0.25 segundos)
-        yield return StartCoroutine(Fundido(1f, 0f, 0.25f));
+        // 2. Se aclara la pantalla
+        yield return StartCoroutine(Fundido(1f, 0f, 0.6f));
 
-        // 5. Ya en el salón aclarado, dice su frase sobre la leyenda
-        yield return StartCoroutine(MostrarDialogoConAudio("Miku", "Es hora de regresar a casa, pero qué leyenda tan...", 3.5f));
+        // 3. Después de la transición, Miku dice su línea
+        yield return StartCoroutine(MostrarDialogoConAudio("Miku", "Ya acabo la clase es hora de irse", 3.2f));
 
         if (scriptMovimientoMiku != null) scriptMovimientoMiku.enabled = true;
         if (triggerPuntoTren != null) triggerPuntoTren.enabled = true;
@@ -105,8 +116,8 @@ public class TransicionSalonYTren : MonoBehaviour
 
         // 1. Fundido a negro para subir al tren
         yield return StartCoroutine(Fundido(0f, 1f, 0.6f));
+        yield return new WaitForSeconds(0.3f);
 
-        // Si tienes un punto dentro del vagón en esta escena, coloca ahí a Miku
         if (puntoVagonTren != null)
         {
             jugador.transform.position = puntoVagonTren.position;
@@ -124,33 +135,31 @@ public class TransicionSalonYTren : MonoBehaviour
         if (animMiku != null)
         {
             animMiku.SetFloat("movex", 0f);
-            animMiku.SetFloat("movey", 1f); // De espalda mirando el vagón
+            animMiku.SetFloat("movey", 1f);
             animMiku.SetFloat("speed", 0f);
         }
 
-        // Arranca sonido normal del tren
         if (audioSourceTren != null && sonidoTrenNormal != null)
         {
+            audioSourceTren.spatialBlend = 0f;
             audioSourceTren.clip = sonidoTrenNormal;
             audioSourceTren.loop = true;
             audioSourceTren.Play();
         }
 
-        // Si pusiste puntoVagonTren, aclara para que se vea el fallo; si no, lo hace sobre pantalla oscura
         if (puntoVagonTren != null)
         {
             yield return StartCoroutine(Fundido(1f, 0f, 0.5f));
-            yield return new WaitForSeconds(duracionViajeNormal);
         }
 
-        // 2. INICIA EL FALLO DEL TREN (parpadeos de luz + sacudida + sonido de fallo)
+        yield return new WaitForSeconds(duracionViajeNormal);
+
+        // 2. INICIA EL FALLO DEL TREN
         if (audioSourceTren != null && sonidoFalloChispas != null)
         {
-            audioSourceTren.Stop();
             audioSourceTren.PlayOneShot(sonidoFalloChispas);
         }
 
-        // Empieza a cargar el Nivel 2 en segundo plano mientras ocurre el fallo
         AsyncOperation cargaNivel2 = SceneManager.LoadSceneAsync(nombreEscenaNivel2);
         cargaNivel2.allowSceneActivation = false;
 
@@ -160,11 +169,12 @@ public class TransicionSalonYTren : MonoBehaviour
         float tiempoFallo = 0f;
         float siguienteParpadeo = 0f;
 
+        if (pantallaNegra != null) pantallaNegra.gameObject.SetActive(true);
+
         while (tiempoFallo < duracionFalloTren)
         {
             tiempoFallo += Time.deltaTime;
 
-            // Sacudida brusca de cámara (aumenta conforme avanza el fallo)
             if (camTransform != null)
             {
                 float fuerzaActual = Mathf.Lerp(intensidadSacudida * 0.5f, intensidadSacudida * 1.8f, tiempoFallo / duracionFalloTren);
@@ -176,7 +186,6 @@ public class TransicionSalonYTren : MonoBehaviour
                 );
             }
 
-            // Parpadeo eléctrico (cambia la opacidad negra de golpe como luces fallando)
             if (tiempoFallo >= siguienteParpadeo && pantallaNegra != null)
             {
                 float alfaParpadeo = Random.value > 0.45f ? Random.Range(0.75f, 1f) : Random.Range(0.15f, 0.4f);
@@ -189,12 +198,19 @@ public class TransicionSalonYTren : MonoBehaviour
 
         // 3. APAGÓN TOTAL Y ENTRADA AL NIVEL 2
         if (camTransform != null) camTransform.position = posOriginalCamara;
-        pantallaNegra.color = new Color(0f, 0f, 0f, 1f);
+        if (pantallaNegra != null)
+        {
+            pantallaNegra.gameObject.SetActive(true);
+            pantallaNegra.color = new Color(0f, 0f, 0f, 1f);
+        }
 
-        // Frase rápida de Miku en la oscuridad antes de cambiar de escena
+        if (audioSourceTren != null && audioSourceTren.isPlaying)
+        {
+            audioSourceTren.Stop();
+        }
+
         yield return StartCoroutine(MostrarDialogoConAudio("Miku", "¿Q-qué está pasando...?", 1.8f));
 
-        // Espera a que termine la carga del Nivel 2 y activa la escena
         while (cargaNivel2.progress < 0.9f)
         {
             yield return null;
@@ -210,6 +226,7 @@ public class TransicionSalonYTren : MonoBehaviour
         textoDialogo.text = "";
         if (audioSourceTexto != null && sonidoTecleo != null)
         {
+            audioSourceTexto.spatialBlend = 0f;
             audioSourceTexto.clip = sonidoTecleo;
             audioSourceTexto.loop = true;
             audioSourceTexto.Play();
@@ -237,16 +254,28 @@ public class TransicionSalonYTren : MonoBehaviour
         if (panelDialogo != null) panelDialogo.SetActive(false);
     }
 
-    IEnumerator Fundido(float inicio, float fin, float duracion)
+    IEnumerator Fundido(float alfaInicial, float alfaFinal, float duracion)
     {
+        if (pantallaNegra == null) yield break;
+
+        pantallaNegra.gameObject.SetActive(true);
+        Color colorTemp = pantallaNegra.color;
         float tiempo = 0f;
+
         while (tiempo < duracion)
         {
             tiempo += Time.deltaTime;
-            float alpha = Mathf.Lerp(inicio, fin, tiempo / duracion);
-            pantallaNegra.color = new Color(0f, 0f, 0f, alpha);
+            colorTemp.a = Mathf.Lerp(alfaInicial, alfaFinal, tiempo / duracion);
+            pantallaNegra.color = colorTemp;
             yield return null;
         }
-        pantallaNegra.color = new Color(0f, 0f, 0f, fin);
+
+        colorTemp.a = alfaFinal;
+        pantallaNegra.color = colorTemp;
+
+        if (alfaFinal == 0f)
+        {
+            pantallaNegra.gameObject.SetActive(false);
+        }
     }
 }
