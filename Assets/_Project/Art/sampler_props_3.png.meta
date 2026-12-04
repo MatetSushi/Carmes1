@@ -118,12 +118,12 @@ TextureImporter:
       name: sampler_props_3_0
       rect:
         serializedVersion: 2
-        x: 135
-        y: 14
-        width: 276
-        height: 387
+        x: 0
+        y: 0
+        width: 1920
+        height: 427
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -136,99 +136,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: sampler_props_3_1
-      rect:
-        serializedVersion: 2
-        x: 578
-        y: 56
-        width: 232
-        height: 291
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: a05f99f27c5584d40a384c052e478193
-      internalID: -1764075441
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: sampler_props_3_2
-      rect:
-        serializedVersion: 2
-        x: 844
-        y: 54
-        width: 228
-        height: 291
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 9bbb3abc4a75be040aad5474f5fdc017
-      internalID: 8694358
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: sampler_props_3_3
-      rect:
-        serializedVersion: 2
-        x: 1108
-        y: 54
-        width: 225
-        height: 288
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: af79c069d9b87ec498ecc897ec91a714
-      internalID: 1405830828
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: sampler_props_3_4
-      rect:
-        serializedVersion: 2
-        x: 1494
-        y: 11
-        width: 298
-        height: 397
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: d9ea0adfaad8e494a93f472e78ce759f
-      internalID: 130111694
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 15dabbd18217b044e98bd7cd00106e64
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -236,15 +148,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":1.0},"gridSpriteSize":{"x":384.0,"y":427.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
     nameFileIdTable:
       sampler_props_3_0: 6749797772908273674
-      sampler_props_3_1: -1764075441
-      sampler_props_3_2: 8694358
-      sampler_props_3_3: 1405830828
-      sampler_props_3_4: 130111694
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
