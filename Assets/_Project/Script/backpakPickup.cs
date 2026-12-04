@@ -6,16 +6,44 @@ public class BackpackPickup : MonoBehaviour
     public bool recogerAlTocar = false;
     public KeyCode teclaInteraccion = KeyCode.E;
 
+    [Header("Indicador Visual (Globo / Presiona E)")]
+    public GameObject indicadorInteraccion;
+
     [Header("Visual en el jugador")]
     [Tooltip("Arrastra aquí el objeto MochilaVisual que está dentro de Miku")]
     public GameObject mochilaEnJugador;
 
+    [Header("Diálogo al recoger")]
+    public IntroDialogueController controlDialogo;
+    public string mensajeAlRecoger = "Ya es hora de irme";
+
     public static bool tieneMochila = false;
     private bool jugadorCerca = false;
 
+    private void Awake()
+    {
+        tieneMochila = false;
+
+        if (indicadorInteraccion != null)
+        {
+            indicadorInteraccion.SetActive(false);
+        }
+    }
+
     private void Update()
     {
-        if (!recogerAlTocar && jugadorCerca && Input.GetKeyDown(teclaInteraccion))
+        bool dialogoAbierto = controlDialogo != null && controlDialogo.Start_panel.activeSelf;
+
+        if (indicadorInteraccion != null)
+        {
+            bool debeMostrar = jugadorCerca && !recogerAlTocar && !dialogoAbierto && !tieneMochila;
+            if (indicadorInteraccion.activeSelf != debeMostrar)
+            {
+                indicadorInteraccion.SetActive(debeMostrar);
+            }
+        }
+
+        if (!dialogoAbierto && !recogerAlTocar && jugadorCerca && Input.GetKeyDown(teclaInteraccion))
         {
             TomarMochila();
         }
@@ -38,6 +66,10 @@ public class BackpackPickup : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             jugadorCerca = false;
+            if (indicadorInteraccion != null)
+            {
+                indicadorInteraccion.SetActive(false);
+            }
         }
     }
 
@@ -45,18 +77,21 @@ public class BackpackPickup : MonoBehaviour
     {
         tieneMochila = true;
 
-        // Enciende la mochila en la espalda de Miku
-        if (mochilaEnJugador != null)
+        if (indicadorInteraccion != null)
         {
-            mochilaEnJugador.SetActive(true);
+            indicadorInteraccion.SetActive(false);
         }
 
         if (mochilaEnJugador != null)
         {
             mochilaEnJugador.SetActive(true);
+        }
+
+        if (controlDialogo != null)
+        {
+            controlDialogo.MostrarMensajeUnico(mensajeAlRecoger);
         }
 
         gameObject.SetActive(false);
     }
 }
-
