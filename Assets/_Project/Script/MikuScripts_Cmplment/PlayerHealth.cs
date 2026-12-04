@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -11,6 +10,9 @@ public class PlayerHealth : MonoBehaviour
 
     [Header("Proteccion")]
     [SerializeField] private float tiempoInvulnerabilidad = 1f;
+
+    [Header("Sonido de Danio")]
+    [SerializeField] private AudioSource audioDanio;
 
     private float vidaActual;
     private float siguienteGolpePermitido;
@@ -29,6 +31,7 @@ public class PlayerHealth : MonoBehaviour
         animator = GetComponentInChildren<Animator>();
 
         vidaActual = vidaMaxima;
+
         ActualizarBarraVida();
     }
 
@@ -37,21 +40,43 @@ public class PlayerHealth : MonoBehaviour
         if (derrotada || cantidad <= 0f)
             return;
 
+        // Evitar recibir danio durante
+        // el periodo de invulnerabilidad.
+
         if (Time.time < siguienteGolpePermitido)
             return;
 
-        vidaActual = Mathf.Max(0f, vidaActual - cantidad);
+        vidaActual = Mathf.Max(
+            0f,
+            vidaActual - cantidad
+        );
 
         siguienteGolpePermitido =
             Time.time + tiempoInvulnerabilidad;
 
         ActualizarBarraVida();
 
+        // Reproducir el sonido unicamente
+        // cuando Miku pierde vida.
+
+        ReproducirSonidoDanio();
+
         Debug.Log("Vida de Miku: " + vidaActual);
 
         if (vidaActual <= 0f)
         {
             Morir();
+        }
+    }
+
+    private void ReproducirSonidoDanio()
+    {
+        if (audioDanio != null &&
+            audioDanio.clip != null)
+        {
+            audioDanio.PlayOneShot(
+                audioDanio.clip
+            );
         }
     }
 

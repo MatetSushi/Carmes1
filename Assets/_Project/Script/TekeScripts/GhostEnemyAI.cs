@@ -10,17 +10,21 @@ public class GhostEnemyAI : MonoBehaviour
         Persiguiendo,
         Retirandose,
         Descansando,
-        RetomandoPatrulla
+        RetomandoPatrulla,
+        Investigando,
+        Buscando
     }
 
     [Header("Referencias")]
     [SerializeField] private Transform miku;
     [SerializeField] private Animator animator;
+    [SerializeField] private TekeAudio sonidos;
 
     [Header("Velocidades")]
     [SerializeField] private float velocidadPatrulla = 1.5f;
     [SerializeField] private float velocidadPersecucion = 4f;
     [SerializeField] private float velocidadRetirada = 2f;
+    [SerializeField] private float velocidadBusqueda = 2f;
 
     [Header("Deteccion")]
     [SerializeField] private float rangoDeteccion = 6f;
@@ -35,6 +39,11 @@ public class GhostEnemyAI : MonoBehaviour
     [SerializeField] private float duracionRetirada = 1.2f;
     [SerializeField] private float tiempoDescanso = 3f;
 
+    [Header("Memoria y Busqueda")]
+    [SerializeField] private float tiempoInvestigacion = 8f;
+    [SerializeField] private float tiempoBusqueda = 4f;
+    [SerializeField] private float radioBusqueda = 1.5f;
+
     [Header("Obstaculos")]
     [SerializeField] private LayerMask capasObstaculos;
     [SerializeField] private float margenPared = 0.03f;
@@ -45,6 +54,8 @@ public class GhostEnemyAI : MonoBehaviour
 
     [Header("Estado Actual")]
     [SerializeField] private Estado estadoActual;
+    [SerializeField] private Vector2 ultimaPosicionVista;
+    [SerializeField] private float temporizador;
 
     private TekeWaypoints waypoints;
     private TekeNavigation navegacion;
@@ -52,8 +63,17 @@ public class GhostEnemyAI : MonoBehaviour
 
     private Vector2 destinoRetirada;
 
-    private float temporizador;
     private float siguienteBusqueda;
+    private int puntoBusqueda;
+    private bool tieneMemoria;
+
+    private readonly Vector2[] direccionesBusqueda =
+    {
+        Vector2.up,
+        Vector2.right,
+        Vector2.down,
+        Vector2.left
+    };
 
     private void Awake()
     {
@@ -62,6 +82,9 @@ public class GhostEnemyAI : MonoBehaviour
 
         if (animator == null)
             animator = GetComponentInChildren<Animator>();
+
+        if (sonidos == null)
+            sonidos = GetComponent<TekeAudio>();
 
         if (waypoints == null || navegacion == null)
         {
@@ -100,7 +123,6 @@ public class GhostEnemyAI : MonoBehaviour
     private void Start()
     {
         estadoActual = Estado.Patrullando;
-
         BuscarMiku();
     }
 
@@ -118,6 +140,11 @@ public class GhostEnemyAI : MonoBehaviour
             if (jugador != null)
                 miku = jugador.transform;
         }
+
+        // Comunicar la referencia al sistema de audio.
+
+        if (sonidos != null)
+            sonidos.ConfigurarObjetivo(miku);
 
         if (miku == null)
             return;
@@ -150,17 +177,16 @@ public class GhostEnemyAI : MonoBehaviour
             BuscarMiku();
         }
 
-        // Patrullar si no existe un jugador.
         if (miku == null)
         {
-            CambiarEstado(Estado.Patrullando);
+            tieneMemoria = false;
 
+            CambiarEstado(Estado.Patrullando);
             Patrullar(false);
 
             return;
         }
 
-        // Detenerse si Miku fue derrotada.
         if (saludMiku != null &&
             saludMiku.EstaDerrotada)
         {
@@ -191,15 +217,9 @@ public class GhostEnemyAI : MonoBehaviour
             case Estado.Patrullando:
 
                 if (detectada)
-                {
-                    CambiarEstado(
-                        Estado.Persiguiendo
-                    );
-                }
+                    IniciarPersecucion();
                 else
-                {
                     Patrullar(false);
-                }
 
                 break;
 
@@ -208,21 +228,42 @@ public class GhostEnemyAI : MonoBehaviour
                 if (!visible ||
                     distancia > rangoPerdida)
                 {
-                    CambiarEstado(
-                        Estado.RetomandoPatrulla
-                    );
-                }
-                else if (distancia <= rangoAtaque)
-                {
-                    Atacar();
+                    IniciarInvestigacion();
                 }
                 else
                 {
-                    navegacion.MoverConRuta(
-                        miku.position,
-                        velocidadPersecucion
-                    );
+                    GuardarUltimaPosicion();
+
+                    if (distancia <= rangoAtaque)
+                    {
+                        Atacar();
+                    }
+                    else
+                    {
+                        navegacion.MoverConRuta(
+                            miku.position,
+                            velocidadPersecucion
+                        );
+                    }
                 }
+
+                break;
+
+            case Estado.Investigando:
+
+                if (detectada)
+                    IniciarPersecucion();
+                else
+                    Investigar();
+
+                break;
+
+            case Estado.Buscando:
+
+                if (detectada)
+                    IniciarPersecucion();
+                else
+                    BuscarAlrededores();
 
                 break;
 
@@ -253,11 +294,10 @@ public class GhostEnemyAI : MonoBehaviour
 
                 if (temporizador <= 0f)
                 {
-                    CambiarEstado(
-                        detectada
-                        ? Estado.Persiguiendo
-                        : Estado.RetomandoPatrulla
-                    );
+                    if (detectada)
+                        IniciarPersecucion();
+                    else
+                        IniciarInvestigacion();
                 }
 
                 break;
@@ -265,21 +305,15 @@ public class GhostEnemyAI : MonoBehaviour
             case Estado.RetomandoPatrulla:
 
                 if (detectada)
-                {
-                    CambiarEstado(
-                        Estado.Persiguiendo
-                    );
-                }
+                    IniciarPersecucion();
                 else
-                {
                     Patrullar(true);
-                }
 
                 break;
         }
     }
 
-    // SOLICITAR EL DESTINO DE PATRULLAJE
+    // SISTEMA DE PATRULLAJE
 
     private void Patrullar(bool retomando)
     {
@@ -318,7 +352,145 @@ public class GhostEnemyAI : MonoBehaviour
         );
     }
 
-    // SISTEMA DE ATAQUE Y DAÑO
+    // SISTEMA DE PERSECUCION
+
+    private void IniciarPersecucion()
+    {
+        GuardarUltimaPosicion();
+
+        CambiarEstado(
+            Estado.Persiguiendo
+        );
+    }
+
+    private void GuardarUltimaPosicion()
+    {
+        if (miku == null)
+            return;
+
+        ultimaPosicionVista = miku.position;
+        tieneMemoria = true;
+    }
+
+    // SISTEMA DE INVESTIGACION
+
+    private void IniciarInvestigacion()
+    {
+        if (!tieneMemoria)
+        {
+            VolverAPatrullar();
+            return;
+        }
+
+        temporizador =
+            Mathf.Max(0f, tiempoInvestigacion);
+
+        CambiarEstado(
+            Estado.Investigando
+        );
+    }
+
+    private void Investigar()
+    {
+        temporizador -= Time.fixedDeltaTime;
+
+        float distancia = Vector2.Distance(
+            navegacion.Posicion,
+            ultimaPosicionVista
+        );
+
+        if (distancia <= 0.15f &&
+            navegacion.CaminoLibre(
+                ultimaPosicionVista
+            ))
+        {
+            IniciarBusqueda();
+            return;
+        }
+
+        if (temporizador <= 0f)
+        {
+            VolverAPatrullar();
+            return;
+        }
+
+        navegacion.MoverConRuta(
+            ultimaPosicionVista,
+            velocidadBusqueda
+        );
+    }
+
+    // BUSQUEDA EN LOS ALREDEDORES
+
+    private void IniciarBusqueda()
+    {
+        puntoBusqueda = 0;
+
+        temporizador =
+            Mathf.Max(0f, tiempoBusqueda);
+
+        CambiarEstado(
+            Estado.Buscando
+        );
+    }
+
+    private void BuscarAlrededores()
+    {
+        temporizador -= Time.fixedDeltaTime;
+
+        if (temporizador <= 0f)
+        {
+            VolverAPatrullar();
+            return;
+        }
+
+        for (int i = 0;
+             i < direccionesBusqueda.Length;
+             i++)
+        {
+            Vector2 destino =
+                ultimaPosicionVista +
+                direccionesBusqueda[puntoBusqueda] *
+                Mathf.Max(0f, radioBusqueda);
+
+            bool llego = Vector2.Distance(
+                navegacion.Posicion,
+                destino
+            ) <= 0.1f;
+
+            if (llego ||
+                !navegacion.CaminoLibre(destino))
+            {
+                puntoBusqueda =
+                    (puntoBusqueda + 1) %
+                    direccionesBusqueda.Length;
+
+                continue;
+            }
+
+            navegacion.MoverDirecto(
+                destino,
+                velocidadBusqueda
+            );
+
+            return;
+        }
+
+        navegacion.Detener();
+    }
+
+    // REGRESAR AL PATRULLAJE
+
+    private void VolverAPatrullar()
+    {
+        tieneMemoria = false;
+
+        CambiarEstado(
+            Estado.RetomandoPatrulla
+        );
+    }
+
+    // SISTEMA DE ATAQUE
 
     private void Atacar()
     {
@@ -347,6 +519,8 @@ public class GhostEnemyAI : MonoBehaviour
         );
     }
 
+    // SISTEMA DE DESCANSO
+
     private void IniciarDescanso()
     {
         temporizador = tiempoDescanso;
@@ -356,24 +530,36 @@ public class GhostEnemyAI : MonoBehaviour
         );
     }
 
-    // ADMINISTRACION DE ESTADOS
+    // ADMINISTRACION DE ESTADOS Y AUDIO
 
     private void CambiarEstado(Estado nuevo)
     {
         if (estadoActual == nuevo)
             return;
 
+        Estado anterior = estadoActual;
+
         estadoActual = nuevo;
 
         navegacion.ReiniciarRuta();
         navegacion.Detener();
+
+        // Reproducir la alerta al descubrir a Miku.
+        // No repetirla inmediatamente despues
+        // de cada ataque y descanso.
+
+        if (nuevo == Estado.Persiguiendo &&
+            anterior != Estado.Descansando &&
+            sonidos != null)
+        {
+            sonidos.ReproducirPersecucion();
+        }
     }
 
-    // VISUALIZACION DE LOS RANGOS
+    // VISUALIZACION EN UNITY
 
     private void OnDrawGizmosSelected()
     {
-        // Deteccion.
         Gizmos.color = Color.yellow;
 
         Gizmos.DrawWireSphere(
@@ -381,7 +567,6 @@ public class GhostEnemyAI : MonoBehaviour
             rangoDeteccion
         );
 
-        // Ataque.
         Gizmos.color = Color.red;
 
         Gizmos.DrawWireSphere(
@@ -389,12 +574,34 @@ public class GhostEnemyAI : MonoBehaviour
             rangoAtaque
         );
 
-        // Perdida del jugador.
         Gizmos.color = Color.cyan;
 
         Gizmos.DrawWireSphere(
             transform.position,
             rangoPerdida
         );
+
+        if (Application.isPlaying &&
+            tieneMemoria)
+        {
+            Gizmos.color = Color.magenta;
+
+            Vector3 posicionMemoria =
+                new Vector3(
+                    ultimaPosicionVista.x,
+                    ultimaPosicionVista.y,
+                    transform.position.z
+                );
+
+            Gizmos.DrawSphere(
+                posicionMemoria,
+                0.15f
+            );
+
+            Gizmos.DrawWireSphere(
+                posicionMemoria,
+                radioBusqueda
+            );
+        }
     }
 }
