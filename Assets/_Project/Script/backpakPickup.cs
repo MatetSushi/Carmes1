@@ -1,4 +1,5 @@
 using UnityEngine;
+using TMPro;
 
 public class BackpackPickup : MonoBehaviour
 {
@@ -8,6 +9,8 @@ public class BackpackPickup : MonoBehaviour
 
     [Header("Indicador Visual (Globo / Presiona E)")]
     public GameObject indicadorInteraccion;
+    public TextMeshProUGUI textoIndicador;
+    public string mensajeInteraccion = "E (Interactuar)";
 
     [Header("Visual en el jugador")]
     [Tooltip("Arrastra aquí el objeto MochilaVisual que está dentro de Miku")]
@@ -27,6 +30,11 @@ public class BackpackPickup : MonoBehaviour
         if (indicadorInteraccion != null)
         {
             indicadorInteraccion.SetActive(false);
+        }
+
+        if (textoIndicador != null)
+        {
+        textoIndicador.text = mensajeInteraccion;
         }
     }
 
