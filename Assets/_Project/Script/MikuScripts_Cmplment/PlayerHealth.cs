@@ -17,6 +17,9 @@ public class PlayerHealth : MonoBehaviour
     [Header("Sonido de Danio")]
     [SerializeField] private AudioSource audioDanio;
 
+    [Header("Pantalla de Derrota")]
+    [SerializeField] private GameObject panelDerrota;
+
     [Header("Estado Actual")]
     [SerializeField] private float vidaActual;
 
@@ -128,6 +131,9 @@ public class PlayerHealth : MonoBehaviour
 
         if (animator != null)
             animator.SetFloat("speed", 0f);
+
+        if (panelDerrota != null)
+            panelDerrota.SetActive(true);
 
         Debug.Log("Miku ha sido derrotada");
     }
