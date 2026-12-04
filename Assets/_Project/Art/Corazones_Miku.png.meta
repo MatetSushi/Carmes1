@@ -1,0 +1,669 @@
+fileFormatVersion: 2
+guid: 3e84e5345b818694b81e58ff7796b1de
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1436581673690216469
+    second: Corazones_Miku_0
+  - first:
+      213: 3126255864059770331
+    second: Corazones_Miku_1
+  - first:
+      213: 5191213492029227147
+    second: Corazones_Miku_2
+  - first:
+      213: 3250641941727252605
+    second: Corazones_Miku_3
+  - first:
+      213: -767304242623212293
+    second: Corazones_Miku_4
+  - first:
+      213: 3605202753297064031
+    second: Corazones_Miku_5
+  - first:
+      213: -8758857851011178288
+    second: Corazones_Miku_6
+  - first:
+      213: -2654283029261402991
+    second: Corazones_Miku_7
+  - first:
+      213: 9020056919848734231
+    second: Corazones_Miku_8
+  - first:
+      213: 9034337860594768448
+    second: Corazones_Miku_9
+  - first:
+      213: -7925141107970999656
+    second: Corazones_Miku_10
+  - first:
+      213: 6183008184574965931
+    second: Corazones_Miku_11
+  - first:
+      213: -5785637506676082320
+    second: Corazones_Miku_12
+  - first:
+      213: -2467556390078177678
+    second: Corazones_Miku_13
+  - first:
+      213: 1383859070085902887
+    second: Corazones_Miku_14
+  - first:
+      213: 7451732530834077309
+    second: Corazones_Miku_15
+  - first:
+      213: -7142861285662174418
+    second: Corazones_Miku_16
+  - first:
+      213: -7377932716132014830
+    second: Corazones_Miku_17
+  - first:
+      213: -3070360238417661253
+    second: Corazones_Miku_18
+  - first:
+      213: -7926368269348557757
+    second: Corazones_Miku_19
+  - first:
+      213: 579308351184932831
+    second: Corazones_Miku_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Corazones_Miku_0
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 714
+        width: 46
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7cbd0449c301ce0800000000000000
+      internalID: -1436581673690216469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corazones_Miku_1
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 726
+        width: 32
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5b34e0521b26b20800000000000000
+      internalID: 3126255864059770331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corazones_Miku_2
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 720
+        width: 57
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b800e91ba25ea0840800000000000000
+      internalID: 5191213492029227147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corazones_Miku_3
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 774
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7093a49f999c1d20800000000000000
+      internalID: 3250641941727252605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corazones_Miku_4
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 796
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf41bcf4bdcf955f0800000000000000
+      internalID: -767304242623212293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corazones_Miku_5
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 724
+        width: 167
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f50288d8dc0480230800000000000000
+      internalID: 3605202753297064031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corazones_Miku_6
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 740
+        width: 42
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d06650e039427680800000000000000
+      internalID: -8758857851011178288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corazones_Miku_7
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 730
+        width: 61
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19cb68bd5a71a2bd0800000000000000
+      internalID: -2654283029261402991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corazon_Lleno
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 40
+        width: 783
+        height: 679
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e43617afdad2d70800000000000000
+      internalID: 9020056919848734231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corazones_Miku_9
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 679
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a1d911b6a606d70800000000000000
+      internalID: 9034337860594768448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corazon_Vacio
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 44
+        width: 774
+        height: 651
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89afa88c62e340290800000000000000
+      internalID: -7925141107970999656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corazones_Miku_11
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 589
+        width: 60
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba87ce45f257ec550800000000000000
+      internalID: 6183008184574965931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corazones_Miku_12
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 540
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079356f575945bfa0800000000000000
+      internalID: -5785637506676082320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corazones_Miku_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 306
+        width: 93
+        height: 222
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e1522798a71cdd0800000000000000
+      internalID: -2467556390078177678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corazones_Miku_14
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 508
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7223ca30e74743310800000000000000
+      internalID: 1383859070085902887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corazones_Miku_15
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 113
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76769d714fd96760800000000000000
+      internalID: 7451732530834077309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corazones_Miku_16
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 123
+        width: 21
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23573451857fdc90800000000000000
+      internalID: -7142861285662174418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corazones_Miku_17
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 121
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215e73ed8415c9990800000000000000
+      internalID: -7377932716132014830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corazones_Miku_18
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 79
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb2b1a071a3e365d0800000000000000
+      internalID: -3070360238417661253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corazones_Miku_19
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 66
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c2d820e02eff190800000000000000
+      internalID: -7926368269348557757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corazones_Miku_20
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 16
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf8bc740ed1a0800800000000000000
+      internalID: 579308351184932831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4248aec67addb7540bf3682081d6a586
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+      - key: SpriteEditor.SliceOnImport
+        value: False
+    nameFileIdTable:
+      Corazon_Lleno: 9020056919848734231
+      Corazon_Vacio: -7925141107970999656
+      Corazones_Miku_0: -1436581673690216469
+      Corazones_Miku_1: 3126255864059770331
+      Corazones_Miku_11: 6183008184574965931
+      Corazones_Miku_12: -5785637506676082320
+      Corazones_Miku_13: -2467556390078177678
+      Corazones_Miku_14: 1383859070085902887
+      Corazones_Miku_15: 7451732530834077309
+      Corazones_Miku_16: -7142861285662174418
+      Corazones_Miku_17: -7377932716132014830
+      Corazones_Miku_18: -3070360238417661253
+      Corazones_Miku_19: -7926368269348557757
+      Corazones_Miku_2: 5191213492029227147
+      Corazones_Miku_20: 579308351184932831
+      Corazones_Miku_3: 3250641941727252605
+      Corazones_Miku_4: -767304242623212293
+      Corazones_Miku_5: 3605202753297064031
+      Corazones_Miku_6: -8758857851011178288
+      Corazones_Miku_7: -2654283029261402991
+      Corazones_Miku_9: 9034337860594768448
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -8,13 +8,18 @@ public class PlayerHealth : MonoBehaviour
     [SerializeField] private float vidaMaxima = 100f;
     [SerializeField] private Slider barraVida;
 
+    [Header("Contador de Corazones")]
+    [SerializeField] private MikuHealthUI contadorVida;
+
     [Header("Proteccion")]
     [SerializeField] private float tiempoInvulnerabilidad = 1f;
 
     [Header("Sonido de Danio")]
     [SerializeField] private AudioSource audioDanio;
 
-    private float vidaActual;
+    [Header("Estado Actual")]
+    [SerializeField] private float vidaActual;
+
     private float siguienteGolpePermitido;
     private bool derrotada;
 
@@ -30,10 +35,19 @@ public class PlayerHealth : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponentInChildren<Animator>();
 
+        // Buscar automaticamente el contador.
+        if (contadorVida == null)
+        {
+            contadorVida =
+                GetComponentInChildren<MikuHealthUI>(true);
+        }
+
         vidaActual = vidaMaxima;
 
         ActualizarBarraVida();
     }
+
+    // RECIBIR DANIO
 
     public void RecibirDanio(float cantidad)
     {
@@ -42,7 +56,6 @@ public class PlayerHealth : MonoBehaviour
 
         // Evitar recibir danio durante
         // el periodo de invulnerabilidad.
-
         if (Time.time < siguienteGolpePermitido)
             return;
 
@@ -56,9 +69,6 @@ public class PlayerHealth : MonoBehaviour
 
         ActualizarBarraVida();
 
-        // Reproducir el sonido unicamente
-        // cuando Miku pierde vida.
-
         ReproducirSonidoDanio();
 
         Debug.Log("Vida de Miku: " + vidaActual);
@@ -68,6 +78,8 @@ public class PlayerHealth : MonoBehaviour
             Morir();
         }
     }
+
+    // SONIDO DE DANIO
 
     private void ReproducirSonidoDanio()
     {
@@ -80,15 +92,29 @@ public class PlayerHealth : MonoBehaviour
         }
     }
 
+    // ACTUALIZAR LA INTERFAZ
+
     private void ActualizarBarraVida()
     {
+        // Barra de vida tradicional.
         if (barraVida != null)
         {
             barraVida.minValue = 0f;
             barraVida.maxValue = vidaMaxima;
             barraVida.value = vidaActual;
         }
+
+        // Actualizar los corazones.
+        if (contadorVida != null)
+        {
+            contadorVida.ActualizarCorazones(
+                vidaActual,
+                vidaMaxima
+            );
+        }
     }
+
+    // DERROTA DE MIKU
 
     private void Morir()
     {
