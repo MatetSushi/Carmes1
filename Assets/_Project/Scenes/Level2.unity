@@ -44322,6 +44322,14 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1810155421897216325, guid: 8551e7c7fdc1eec47a1fe906bce36291, type: 3}
+      propertyPath: runSpeed
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 1810155421897216325, guid: 8551e7c7fdc1eec47a1fe906bce36291, type: 3}
+      propertyPath: walkSpeed
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1810155421897216325, guid: 8551e7c7fdc1eec47a1fe906bce36291, type: 3}
       propertyPath: staminaBar
       value: 
       objectReference: {fileID: 1919601274}
