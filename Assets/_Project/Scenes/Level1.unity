@@ -27051,8 +27051,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 371d6276c6f0a784e8d2f8d51cd3e0e5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  walkSpeed: 5
-  runSpeed: 7
+  walkSpeed: 7
+  runSpeed: 9
   maxStamina: 100
   staminaDrain: 25
   staminaRegen: 15
