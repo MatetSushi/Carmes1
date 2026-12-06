@@ -1,6 +1,4 @@
-using UnityEngine.InputSystem;
 using UnityEngine;
-using UnityEditor.Callbacks;
 
 public class MovimientoYChoque : MonoBehaviour
 {
@@ -9,30 +7,30 @@ public class MovimientoYChoque : MonoBehaviour
     private float directioY;
     private float directioX;
     private Vector2 direction;
-        
+
     void Start()
     {
     }
 
     void Update()
-    { 
-    directioY = Input.GetAxisRaw("Vertical");
-        
-    directioX = Input.GetAxisRaw("Horizontal");
-    direction = new Vector2(directioX, directioY).normalized;
+    {
+        directioY = Input.GetAxisRaw("Vertical");
+
+        directioX = Input.GetAxisRaw("Horizontal");
+
+        direction = new Vector2(directioX, directioY).normalized;
     }
 
     void FixedUpdate()
     {
-        rb.MovePosition (
+        rb.MovePosition(
             rb.position + direction * speed * Time.fixedDeltaTime
-        ); 
-
+        );
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        // Si choca con un objeto que tenga el tag "Player", se destruye a sí mismo
+        // Destruye el objeto con el tag Otherball
         if (collision.gameObject.CompareTag("Otherball"))
         {
             Destroy(collision.gameObject);
