@@ -1,0 +1,77 @@
+name: Publicar Estacion Carmesi en itch.io
+
+on:
+  push:
+    branches: [game_deploy]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-y-deploy:
+    if: github.ref == 'refs/heads/game_deploy'
+    runs-on: ubuntu-latest
+    environment: itchio-production
+
+    steps:
+      - name: Liberar espacio en disco
+        uses: jlumbroso/free-disk-space@v1.3.1
+        with:
+          tool-cache: false
+          android: true
+          dotnet: true
+          haskell: true
+          large-packages: true
+          docker-images: true
+          swap-storage: true
+
+      - name: Descargar el codigo
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+          fetch-depth: 0
+
+      - name: Cache de la carpeta Library
+        uses: actions/cache@v4
+        with:
+          path: Library
+          key: Library-WebGL-6000.6.4f1-${{ hashFiles('Assets/**', 'Packages/**', 'ProjectSettings/**') }}
+          restore-keys: Library-WebGL-6000.6.4f1-
+
+      - name: Compilar Estacion Carmesi para Web
+        uses: game-ci/unity-builder@v4.8.2
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+        with:
+          unityVersion: 6000.6.4f1
+          targetPlatform: WebGL
+          buildProfile: 'Assets/Settings/Build Profiles/Web.asset'
+          dockerShmSize: 2g
+
+      - name: Buscar la carpeta con index.html
+        id: carpeta
+        run: |
+          INDEX=$(find build -name index.html | head -n 1)
+          if [ -z "$INDEX" ]; then
+            echo "No se encontro index.html"
+            exit 1
+          fi
+          echo "ruta=$(dirname "$INDEX")" >> "$GITHUB_OUTPUT"
+
+      - name: Instalar butler
+        run: |
+          curl -fL -o butler.zip https://broth.itch.zone/butler/linux-amd64/LATEST/archive/default
+          unzip -q butler.zip -d butler
+          chmod +x butler/butler
+          ./butler/butler -V
+
+      - name: Publicar Estacion Carmesi en itch.io
+        env:
+          BUTLER_API_KEY: ${{ secrets.BUTLER_API_KEY }}
+        run: |
+          ./butler/butler push "${{ steps.carpeta.outputs.ruta }}" \
+            "${{ vars.ITCH_USER }}/${{ vars.ITCH_GAME }}:html5" \
+            --userversion "1.0.${{ github.run_number }}"
